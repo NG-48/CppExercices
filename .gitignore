@@ -1,0 +1,17 @@
+cmake-build-*/
+build/
+out/
+
+.idea/
+
+# Compiled objects and binaries
+*.o
+*.obj
+*.a
+*.so
+*.exe
+*.out
+
+.DS_Store
+*~
+*.swp
